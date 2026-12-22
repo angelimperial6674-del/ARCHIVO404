@@ -1,0 +1,406 @@
+
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARCHIVO 404 — Hay preguntas que todavía no tienen respuesta</title>
+  <meta id="meta-description" name="description" content="ARCHIVO 404: Medio digital de investigación sobre misterios reales, lugares desconocidos, historia oculta, el universo y ciencia inexplicable con rigor documental." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#101010" />
+
+  <!-- Open Graph / Social SEO -->
+  <meta id="og-title" property="og:title" content="ARCHIVO 404 — Hay preguntas que todavía no tienen respuesta" />
+  <meta id="og-description" property="og:description" content="Investigaciones documentadas sobre misterios reales, historia, ciencia y fenómenos del universo." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ARCHIVO 404" />
+
+  <!-- Hreflang SEO -->
+  <link id="hreflang-es" rel="alternate" hreflang="es" href="#/es/" />
+  <link id="hreflang-en" rel="alternate" hreflang="en" href="#/en/" />
+  <link id="hreflang-default" rel="alternate" hreflang="x-default" href="#/" />
+
+  <!-- Dynamic SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23101010'/%3E%3Crect x='2' y='2' width='60' height='60' rx='10' fill='none' stroke='%23262626' stroke-width='2'/%3E%3Cpath d='M16 14h32v36H16z' fill='none' stroke='%23F2F2F2' stroke-width='2.5'/%3E%3Ccircle cx='32' cy='28' r='5' fill='%23D62929'/%3E%3Cpath d='M29.5 31h5l2 11h-9z' fill='%23D62929'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Syne, Space Grotesk, Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#101010',
+            charcoal: '#191919',
+            crimson: '#D62929',
+            crimsonDark: '#A81D1D',
+            ash: '#777777',
+            ivory: '#F2F2F2',
+            hairline: '#262626'
+          },
+          fontFamily: {
+            display: ['"Space Grotesk"', 'sans-serif'],
+            brand: ['"Syne"', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Structured Data (JSON-LD) dynamically updated per route -->
+  <script id="structured-data" type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NewsMediaOrganization",
+    "name": "ARCHIVO 404",
+    "slogan": "Hay preguntas que todavía no tienen respuesta",
+    "description": "Medio digital independiente dedicado a misterios reales, historia oculta, astronomía y fenómenos científicos verificables."
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-primary: #101010;
+      --bg-secondary: #191919;
+      --accent-red: #D62929;
+      --text-muted: #777777;
+      --text-light: #F2F2F2;
+      --border-line: #262626;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: #101010;
+      color: #F2F2F2;
+    }
+
+    body {
+      background-color: #101010;
+      color: #F2F2F2;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      background-image:
+        radial-gradient(circle at 85% 8%, rgba(214, 41, 41, 0.06), transparent 32%),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+        linear-gradient(to right, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+      background-size: 100% 100%, 48px 48px, 48px 48px;
+    }
+
+    /* Editorial card hover choreography */
+    .editorial-card {
+      background-color: #191919;
+      border: 1px solid #262626;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+    .editorial-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(214, 41, 41, 0.55);
+      box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.75), 0 0 24px -8px rgba(214, 41, 41, 0.22);
+    }
+    .editorial-card .card-img {
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .editorial-card:hover .card-img {
+      transform: scale(1.05);
+    }
+
+    /* Subtle page entrance animation */
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(14px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .view-enter {
+      animation: fadeSlideUp 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Reading progress bar */
+    #reading-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, #D62929, #ff5252);
+      z-index: 60;
+      transition: width 0.1s linear;
+    }
+
+    /* AdSense structural container blueprint */
+    .adsense-slot {
+      background: repeating-linear-gradient(
+        -45deg,
+        #141414,
+        #141414 10px,
+        #181818 10px,
+        #181818 20px
+      );
+      border: 1px dashed #333333;
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #101010;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2b2b2b;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D62929;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col selection:bg-crimson selection:text-ivory">
+
+  <!-- Barra de progreso de lectura (activa dentro de artículos) -->
+  <div id="reading-progress" aria-hidden="true"></div>
+
+  <!-- Toast de notificaciones del sistema -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- ===================================================================== -->
+  <!-- ENCABEZADO STICKY PRINCIPAL                                           -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-obsidian/92 backdrop-blur-md border-b border-hairline">
+    <!-- Barra superior de telemetría editorial -->
+    <div class="border-b border-hairline/70 bg-charcoal/50 hidden sm:block">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-8 flex items-center justify-between text-[11px] font-mono text-ash">
+        <div class="flex items-center gap-3">
+          <span class="inline-flex items-center gap-1.5 text-ivory/80">
+            <span class="w-1.5 h-1.5 rounded-full bg-crimson animate-pulse"></span>
+            SYS.ARCHIVE // ACTIVE
+          </span>
+          <span>•</span>
+          <span id="header-slogan" class="truncate">Hay preguntas que todavía no tienen respuesta.</span>
+        </div>
+        <div class="flex items-center gap-4">
+          <button type="button" onclick="navigateTo('sobre-nosotros')" class="hover:text-ivory transition" data-i18n="nav.about">Sobre nosotros</button>
+          <button type="button" onclick="navigateTo('contacto')" class="hover:text-ivory transition" data-i18n="nav.contact">Contacto</button>
+          <button type="button" onclick="openSeoKitModal()" class="text-crimson hover:underline transition">SEO / AdSense Kit</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Barra principal de navegación -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4">
+      <!-- Logotipo ARCHIVO 404 -->
+      <a href="#/" onclick="event.preventDefault(); navigateTo('home')" class="flex items-center gap-3 group focus:outline-none" aria-label="ARCHIVO 404 Inicio">
+        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-charcoal border border-hairline group-hover:border-crimson/70 flex items-center justify-center transition relative overflow-hidden">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="4" y="2.5" width="16" height="19" rx="1.5" stroke="#F2F2F2" stroke-width="1.75"/>
+            <circle cx="12" cy="10" r="2.2" fill="#D62929"/>
+            <path d="M10.7 11.8h2.6l1 5.2H9.7l1-5.2z" fill="#D62929"/>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-brand font-extrabold text-lg sm:text-xl tracking-tight text-ivory leading-none">
+            ARCHIVO <span class="text-crimson">404</span>
+          </span>
+          <span class="font-mono text-[10px] tracking-[0.22em] text-ash uppercase mt-1 hidden xs:block">
+            DIGITAL DOSSIER
+          </span>
+        </div>
+      </a>
+
+      <!-- Navegación Desktop -->
+      <nav class="hidden lg:flex items-center gap-1" aria-label="Categorías principales" id="desktop-nav">
+        <!-- Renderizado dinámicamente -->
+      </nav>
+
+      <!-- Acciones derechas: Buscador, Selector ES/EN, Menú Móvil -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- Botón de búsqueda rápida -->
+        <button
+          type="button"
+          onclick="toggleSearchOverlay()"
+          class="h-10 px-3 sm:px-3.5 rounded-lg bg-charcoal border border-hairline hover:border-crimson/60 text-ivory/90 hover:text-ivory flex items-center gap-2 text-xs font-mono transition"
+          aria-label="Buscar en ARCHIVO 404"
+        >
+          <svg class="w-4 h-4 text-crimson" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="7" />
+            <path stroke-linecap="round" d="M20 20l-3.5-3.5" />
+          </svg>
+          <span class="hidden md:inline" data-i18n="nav.searchBtn">Buscar</span>
+          <kbd class="hidden xl:inline-block px-1.5 py-0.5 text-[10px] bg-obsidian border border-hairline rounded text-ash">/</kbd>
+        </button>
+
+        <!-- Selector Bilingüe ES / EN -->
+        <div class="inline-flex rounded-lg bg-charcoal border border-hairline p-0.5 font-mono text-xs" role="group" aria-label="Selector de idioma">
+          <button
+            type="button"
+            id="lang-btn-es"
+            onclick="setLanguage('es')"
+            class="px-2.5 py-1.5 rounded-md font-semibold transition cursor-pointer"
+          >ES</button>
+          <button
+            type="button"
+            id="lang-btn-en"
+            onclick="setLanguage('en')"
+            class="px-2.5 py-1.5 rounded-md font-semibold transition cursor-pointer"
+          >EN</button>
+        </div>
+
+        <!-- Botón Hamburguesa Móvil -->
+        <button
+          type="button"
+          id="mobile-menu-btn"
+          onclick="toggleMobileMenu()"
+          class="lg:hidden w-10 h-10 rounded-lg bg-charcoal border border-hairline hover:border-crimson/60 flex items-center justify-center text-ivory transition"
+          aria-label="Abrir menú de navegación"
+          aria-expanded="false"
+        >
+          <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" d="M6 6l12 12M6 18L18 6" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Cajón de Menú Móvil -->
+    <div id="mobile-menu-drawer" class="hidden lg:hidden border-t border-hairline bg-obsidian/98 px-4 pt-4 pb-6 space-y-4">
+      <div class="text-[11px] font-mono uppercase tracking-widest text-ash" data-i18n="nav.categoriesLabel">Secciones del Archivo</div>
+      <div id="mobile-nav-links" class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+        <!-- Renderizado dinámicamente -->
+      </div>
+      <div class="pt-3 border-t border-hairline flex flex-wrap gap-4 text-xs font-mono text-ash">
+        <button type="button" onclick="navigateTo('sobre-nosotros'); toggleMobileMenu(false)" class="hover:text-ivory" data-i18n="nav.about">Sobre nosotros</button>
+        <button type="button" onclick="navigateTo('contacto'); toggleMobileMenu(false)" class="hover:text-ivory" data-i18n="nav.contact">Contacto</button>
+        <button type="button" onclick="navigateTo('privacidad'); toggleMobileMenu(false)" class="hover:text-ivory" data-i18n="nav.privacy">Privacidad</button>
+        <button type="button" onclick="openSeoKitModal(); toggleMobileMenu(false)" class="text-crimson">SEO / AdSense Kit</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- BUSCADOR OVERLAY INTERACTIVO                                          -->
+  <!-- ===================================================================== -->
+  <div id="search-overlay" class="fixed inset-0 z-50 hidden bg-obsidian/92 backdrop-blur-md p-4 sm:p-8 overflow-y-auto" role="dialog" aria-modal="true" aria-label="Buscador de artículos">
+    <div class="max-w-3xl mx-auto mt-6 sm:mt-12">
+      <div class="flex items-center justify-between mb-4">
+        <span class="font-mono text-xs uppercase tracking-widest text-crimson" data-i18n="search.tag">MOTOR DE BÚSQUEDA // EXPEDIENTES</span>
+        <button type="button" onclick="toggleSearchOverlay(false)" class="px-3 py-1.5 rounded-lg bg-charcoal border border-hairline text-xs font-mono text-ash hover:text-ivory transition">
+          ESC ✕
+        </button>
+      </div>
+      <div class="relative">
+        <input
+          type="search"
+          id="global-search-input"
+          autocomplete="off"
+          class="w-full h-14 sm:h-16 pl-12 pr-4 rounded-xl bg-charcoal border border-hairline focus:border-crimson focus:outline-none text-ivory text-base sm:text-lg placeholder:text-ash"
+          placeholder="Buscar misterios, lugares, señales, fechas..."
+        />
+        <svg class="w-5 h-5 text-crimson absolute left-4 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="7" />
+          <path stroke-linecap="round" d="M20 20l-3.5-3.5" />
+        </svg>
+      </div>
+      <div id="search-results-container" class="mt-6 space-y-3">
+        <!-- Resultados dinámicos -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- CONTENEDOR PRINCIPAL DE VISTAS DINÁMICAS                              -->
+  <!-- ===================================================================== -->
+  <main id="app-root" class="flex-1 w-full">
+    <!-- Las vistas (Portada, Categoría, Artículo, Sobre Nosotros, Contacto, Privacidad) se renderizan aquí -->
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- PIE DE PÁGINA EDITORIAL PROFESIONAL                                   -->
+  <!-- ===================================================================== -->
+  <footer class="border-t border-hairline bg-charcoal/60 mt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-hairline">
+        <!-- Columna 1: Identidad -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-8 h-8 rounded bg-obsidian border border-hairline flex items-center justify-center">
+              <span class="w-2.5 h-2.5 rounded-full bg-crimson"></span>
+            </div>
+            <span class="font-brand font-extrabold text-xl tracking-tight text-ivory">
+              ARCHIVO <span class="text-crimson">404</span>
+            </span>
+          </div>
+          <p id="footer-slogan" class="font-display text-lg text-ivory/90 font-medium">
+            «Hay preguntas que todavía no tienen respuesta.»
+          </p>
+          <p class="text-sm text-ash leading-relaxed max-w-md" data-i18n="footer.description">
+            Publicación digital independiente dedicada a documentar enigmas históricos, anomalías científicas, exploración profunda y fronteras del conocimiento con fuentes verificables.
+          </p>
+
+          <!-- Redes sociales configurables -->
+          <div class="pt-2">
+            <span class="block font-mono text-[11px] uppercase tracking-widest text-ash mb-3" data-i18n="footer.follow">Canales oficiales</span>
+            <div class="flex flex-wrap items-center gap-2.5" id="social-links-container">
+              <!-- Renderizado desde SOCIAL_CONFIG -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna 2: Categorías -->
+        <div class="lg:col-span-4 space-y-3">
+          <h3 class="font-mono text-xs uppercase tracking-widest text-ivory" data-i18n="footer.categories">Archivo Temático</h3>
+          <ul id="footer-categories" class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-ash">
+            <!-- Dinámico -->
+          </ul>
+        </div>
+
+        <!-- Columna 3: Institucional & Técnico -->
+        <div class="lg:col-span-3 space-y-3">
+          <h3 class="font-mono text-xs uppercase tracking-widest text-ivory" data-i18n="footer.editorial">Medio & Cumplimiento</h3>
+          <ul class="space-y-2 text-sm text-ash">
+            <li><button type="button" onclick="navigateTo('sobre-nosotros')" class="hover:text-crimson transition" data-i18n="nav.about">Sobre nosotros</button></li>
+            <li><button type="button" onclick="navigateTo('contacto')" class="hover:text-crimson transition" data-i18n="nav.contact">Contacto y envíos</button></li>
+            <li><button type="button" onclick="navigateTo('privacidad')" class="hover:text-crimson transition" data-i18n="nav.privacy">Política de privacidad</button></li>
+            <li><button type="button" onclick="resetCookieConsent()" class="hover:text-crimson transition" data-i18n="footer.cookies">Preferencias de cookies</button></li>
+            <li><button type="button" onclick="openSeoKitModal()" class="text-ivory/80 hover:text-crimson transition font-mono text-xs">↗ Sitemap, Robots.txt & AdSense</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-ash">
+        <p>© <span id="current-year">2026</span> ARCHIVO 404. <span data-i18n="footer.rights">Todos los derechos reservados.</span></p>
+        <p class="text-center sm:text-right" data-i18n="footer.editorialNote">Rigor documental • Cero sensacionalismo • Preparado para Google Search & AdSense</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- AVISO DE COOKIES (RGPD / ADSENSE COMPLIANCE)                          -->
+  <!-- ===================================================================== -->
+  <div id="cookie-banner" class="fixed bottom-4 left-4 right-4 md:left-auto md:right-6 md:max-w-lg z-40 hidden bg-charcoal/98 backdrop-blur-md border border-hairline rounded-2xl p-5 shadow-2xl">
+    <div class="flex items-start gap-3">
+      <span class="w-2.5 h-2.5 rounded-full bg-crimson mt-1.5 shrink-0"></span>
+      <div class="space-y-3">
+        <h4 class="font-display font-bold text-sm text-ivory" data-i18n="cookies.title">Transparencia y uso de cookies</h4>
+        <p class="text-xs text-ash leading-relaxed" data-i18n="cookies.text">
+          Utilizamos almacen
